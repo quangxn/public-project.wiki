@@ -1,2 +1,7 @@
 * Slide Thánh lễ:
-https://github.com/quangxn/public-project
+
+https://drive.google.com/drive/folders/1T60NGLnwQgz1w6wPBaMi9ARCOTXUfcBe?usp=sharing 
+
+https://drive. google. com/drive/folders/1T60NGLnwQgz1w6wPBaMi9ARCOTXUfcBe?usp=sharing 
+
+https://www.facebook.com/groups/catholicdesign/media
